@@ -1,0 +1,57 @@
+#notes-section {
+  background: #dae5f5;
+  flex: 20;
+  height: inherit;
+  display: flex;
+  place-content: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+  position: relative;
+  gap: 20px;
+
+  #hero-img {
+    width: 50%;
+  }
+
+  #title-and-text {
+    width: 50%;
+    text-align: center;
+    font-weight: bold;
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+  }
+
+  #bottom-text {
+    bottom: 2rem;
+    width: 100%;
+    justify-content: center;
+    position: absolute;
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    color: #292929;
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  #notes-section {
+    background: #4c4e50;
+  }
+}
+
+@media (max-width: 800px) {
+  #hero-img {
+    width: 70% !important;
+  }
+  #title-and-text {
+    width: 70% !important;
+
+    h1 {
+      font-size: 2rem;
+    }
+  }
+}

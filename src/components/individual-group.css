@@ -1,0 +1,97 @@
+#indi-group-viewer {
+  flex: 20;
+  height: inherit;
+  background-color: #dae5f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  #heading {
+    display: flex;
+    gap: 1rem;
+    background-color: #001f8b;
+    padding: 0.5rem 1rem;
+    color: white;
+
+    #back-btn {
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    #group-icon {
+      border-radius: 50%;
+      padding: 0.5rem;
+      width: 25px;
+      height: 25px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+  }
+
+  #notes-container {
+    flex-grow: 1;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    padding: 1.5rem;
+
+    .note {
+      background: white;
+      padding: 1rem;
+      box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.5);
+      border-radius: 5px;
+      font-size: small;
+      position: relative;
+      margin-bottom: 1.5rem;
+
+      #note-metadata {
+        margin-top: 20px;
+        display: flex;
+        justify-content: end;
+        font-weight: 700;
+
+        ul {
+          margin: 0;
+          padding: 0 0 0 20px;
+        }
+      }
+    }
+
+    .note:last-child {
+      margin-bottom: 0px;
+    }
+  }
+
+  #text-area-cont {
+    background-color: #001f8b;
+    padding: 1rem;
+    position: relative;
+
+    textarea {
+      outline: none;
+      height: 20vh;
+      resize: none;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 1rem;
+      font-family: "Roboto", "Courier New", Courier, monospace;
+    }
+
+    #send-button {
+      position: absolute;
+      background: white;
+      bottom: 2rem;
+      right: 2rem;
+      padding: 8px;
+
+      &:hover {
+        border-color: white;
+      }
+
+      &:focus,
+      &:focus-visible {
+        outline: 4px auto white;
+      }
+    }
+  }
+}
